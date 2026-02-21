@@ -40,7 +40,7 @@ Python • Pandas • Matplotlib • Seaborn • Scikit-Learn
 
 ## 📷 Visualisations
 ### Smoker vs Charges
-![Smoker Boxplot](images/smoker_boxplot.png)
+![Smoker Boxplot](python-portfolio-project-starter-files/images/smoker_boxplot.jpg)
 
 ### BMI vs Charges
-![BMI Scatter](images/bmi_scatter.png)
+![BMI vs Charges](python-portfolio-project-starter-files/images/bmi_scatter.jpg)
